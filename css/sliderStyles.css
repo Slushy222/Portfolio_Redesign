@@ -222,6 +222,15 @@ body {
 }
 
 
+.alternateTwo {
+    font-feature-settings: "aalt" 2;
+}
+
+.tightKerning {
+    letter-spacing: -1%;
+}
+
+
 @media screen and (max-width: 100em) {
     #masthead {
       top: 55%;
